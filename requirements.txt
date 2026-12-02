@@ -1,0 +1,4 @@
+streamlit>=1.45
+snowflake-connector-python>=3.12
+cryptography>=42
+pandas>=2.0
